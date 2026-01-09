@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VERGE | Tech Journey</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <div id="loader">
+        <h1 class="loader-title">VERGE</h1>
+        <div class="progress-container">
+            <div id="progress-bar"></div>
+        </div>
+    </div>
+
+    <canvas id="hero-canvas"></canvas>
+
+    <main id="main-content" style="opacity: 0;">
+        <nav id="navbar" class="glassy-effect">
+            <h1 class="logo">VERGE</h1>
+            <div class="nav-links">
+                <a href="#about">ABOUT</a>
+                <a href="#events">EVENTS</a>
+                <a href="#register">REGISTER</a>
+            </div>
+        </nav>
+
+        <section class="hero-section">
+            <h2 class="hero-title font-black gradient-text" id="hero-title" style="opacity: 0;">VERGE</h2>
+            <p class="hero-subtitle tracking-widest uppercase text-zinc-500" id="hero-subtitle" style="opacity: 0;">A
+                journey to learn tech</p>
+        </section>
+
+        <section id="about" class="content-section">
+            <div class="container glassy-effect">
+                <span class="section-tag">PREMIER EVENTS</span>
+                <h2 class="section-title font-bold">HACATHON</h2>
+                <p class="section-desc">
+                    Join us for an intense 48-hour challenge where innovation meets implementation. VERGE presents a
+                    premier hackathon experience designed to push your boundaries.
+                </p>
+                <div class="line"></div>
+            </div>
+        </section>
+
+        <section id="events" class="content-section">
+            <div class="container ml-auto text-right glassy-effect">
+                <span class="section-tag">ENGINEERING FLAGSHIP</span>
+                <h2 class="section-title font-bold">SRM BUILT6.0</h2>
+                <p class="section-desc ml-auto">
+                    The flagship build-athon of SRM. Create, construct, and conquer with the most talented minds in the
+                    industry.
+                </p>
+                <div class="line ml-auto"></div>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <div class="container glassy-effect">
+                <span class="section-tag">CREATIVE EDGE</span>
+                <h2 class="section-title font-bold">DESIGN COMPETITION</h2>
+                <p class="section-desc">
+                    UI/UX, visual storytelling, and aesthetic precision. Show us your creative edge in our specialized
+                    design event.
+                </p>
+                <div class="line"></div>
+            </div>
+        </section>
+
+        <section id="register" class="content-section">
+            <div class="register-container glassy-effect">
+                <h2 class="font-bold text-white mb-2" style="font-size: 2.5rem; margin-bottom: 2rem;">REGISTRATION</h2>
+                <form id="registration-form">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Full Name</label>
+                            <input type="text" placeholder="John Doe">
+                        </div>
+                        <div class="form-group">
+                            <label>Email Address</label>
+                            <input type="email" placeholder="john@example.com">
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label>Select Event</label>
+                        <select>
+                            <option>Hackathon</option>
+                            <option>SRM BUILT6.0</option>
+                            <option>Design Competition</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Message</label>
+                        <textarea placeholder="Tell us about yourself..."></textarea>
+                    </div>
+                    <button type="submit" class="btn-submit">Register Now</button>
+                </form>
+            </div>
+        </section>
+
+        <footer>
+            <div class="footer-grid">
+                <div>
+                    <h3 class="footer-title">INFO</h3>
+                    <p class="footer-content">
+                        VERGE is a platform for tech enthusiasts to explore, build, and innovate. Join our community and
+                        stay ahead in the tech race.
+                    </p>
+                </div>
+                <div>
+                    <h3 class="footer-title">CONTACT</h3>
+                    <a href="mailto:hello@verge.tech" class="footer-link">hello@verge.tech</a>
+                    <p class="footer-content" style="margin-top: 1rem;">Contact us for collaborations and queries.</p>
+                </div>
+                <div>
+                    <h3 class="footer-title">HOSTING</h3>
+                    <p class="footer-content">Hosting ID: <span class="text-white font-black"
+                            style="font-family: monospace;">VRG-9021-X</span></p>
+                    <p class="footer-content" style="margin-top: 2rem; font-size: 0.8rem;">© 2026 VERGE TECH. All rights
+                        reserved.</p>
+                </div>
+            </div>
+        </footer>
+    </main>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/gh/studio-freight/lenis@1.0.19/bundled/lenis.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
