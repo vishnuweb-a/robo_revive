@@ -91,12 +91,12 @@ function render() {
     drawWidth = canvas.width;
     drawHeight = canvas.width / imgAspect;
     offsetX = 0;
-    offsetY = (canvas.height - drawHeight) / 2;
+    offsetY = (canvas.height - drawHeight) / 2 + 40; // Shift down by 40px
   } else {
     drawWidth = canvas.height * imgAspect;
     drawHeight = canvas.height;
     offsetX = (canvas.width - drawWidth) / 2;
-    offsetY = 0;
+    offsetY = 40; // Shift down by 40px
   }
 
   context.drawImage(img, offsetX, offsetY, drawWidth, drawHeight);
